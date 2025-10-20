@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ฟาร์มผักสีเขียว | ไฮโดรโปนิกส์สดใหม่ ปลอดสารพิษ</title>
+    <!-- โหลด Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- ใช้ Font Inter (ดูสะอาดตาและทันสมัย) -->
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@100..900&family=Noto+Sans+Thai:wght@100..900&display=swap');
+        body {
+            font-family: 'Noto Sans Thai', 'Inter', sans-serif;
+            scroll-behavior: smooth;
+        }
+        .section-header {
+            text-shadow: 0 2px 4px rgba(0,0,0,0.1);
+        }
+    </style>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        'primary-green': '#10B981', // Emerald Green for freshness
+                        'dark-green': '#059669',
+                        'bg-light': '#F0FFF4', // Light Mint for clean background
+                        'bg-dark': '#1F2937', // Dark Gray for contrast
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="bg-bg-light text-gray-800 antialiased">
+
+    <!-- 1. แถบนำทาง (Navigation Bar) -->
+    <header class="sticky top-0 z-50 bg-white shadow-lg border-b border-gray-100">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-4 flex justify-between items-center">
+            <!-- โลโก้/ชื่อฟาร์ม -->
+            <a href="#hero" class="text-3xl font-extrabold tracking-wide text-primary-green hover:text-dark-green transition duration-300">
+                ฟาร์มผักสีเขียว
+            </a>
+            <!-- เมนู -->
+            <nav class="space-x-4">
+                <a href="#hero" class="text-gray-700 hover:text-primary-green transition duration-300 font-medium hidden sm:inline">หน้าแรก</a>
+                <a href="#about" class="text-gray-700 hover:text-primary-green transition duration-300 font-medium hidden sm:inline">เกี่ยวกับเรา</a>
+                <a href="#products" class="text-gray-700 hover:text-primary-green transition duration-300 font-medium">สินค้า</a>
+                <a href="#contact" class="px-4 py-2 bg-primary-green text-white rounded-lg shadow-md hover:bg-dark-green transition duration-300 text-sm font-semibold">ติดต่อ/สั่งซื้อ</a>
+            </nav>
+        </div>
+    </header>
+
+    <!-- 2. ส่วนแนะนำ (Hero Section) - ใส่รูปภาพพื้นหลังฟาร์ม -->
+    <!-- ระบบจะแปลงข้อความใน url('') เป็นรูปภาพที่เกี่ยวข้องให้แสดงผล -->
+    <section id="hero" class="py-24 md:py-32 bg-cover bg-center" style="background-image: url('');">
+        <div class="max-w-4xl mx-auto px-4 text-center bg-white/80 backdrop-blur-sm p-8 rounded-xl shadow-2xl">
+            <h1 class="text-5xl md:text-6xl font-black tracking-tight mb-4 text-dark-green section-header">
+                ผักไฮโดรโปนิกส์สดใหม่ <br class="sm:hidden"> ปลอดสารพิษ ส่งตรงจากฟาร์ม
+            </h1>
+            <p class="text-xl text-gray-700 mb-8 max-w-2xl mx-auto">
+                เราส่งมอบผักใบเขียวคุณภาพสูงที่ปลูกด้วยระบบน้ำวน (Hydroponics) สะอาด ปลอดภัย และมีรสชาติอร่อย
+            </p>
+            <a href="#products" class="inline-block px-10 py-4 text-xl font-bold bg-primary-green text-white rounded-full shadow-lg shadow-primary-green/50 hover:bg-dark-green transform hover:scale-105 transition duration-300">
+                ดูสินค้าของเรา!
+            </a>
+        </div>
+    </section>
+
+    <!-- 3. ส่วนเกี่ยวกับเรา / ประโยชน์ (About/Benefits Section) -->
+    <section id="about" class="py-16 md:py-24">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <h2 class="text-4xl font-bold mb-12 text-center text-dark-green section-header">ทำไมต้องเลือกผักไฮโดรโปนิกส์จากเรา?</h2>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <!-- Benefit 1: ปลอดสารพิษ -->
+                <div class="bg-white p-8 rounded-xl shadow-lg border-t-4 border-primary-green transform transition duration-500 hover:scale-[1.02] hover:shadow-xl">
+                    <div class="text-5xl text-primary-green mb-4 text-center">
+                        <!-- Icon Placeholder: Leaf -->
+                        <svg xmlns="http://www.w3.org/2000/svg" class="h-12 w-12 mx-auto" viewBox="0 0 24 24" fill="currentColor"><path d="M17.3 3.3c-2.3 2.3-4.5 4.5-6.8 6.8-.7.7-1.4 1.4-2.1 2.1-.2.2-.4.4-.6.6C5.5 13.7 4.5 15.1 4 17c-.1.5-.2 1.1-.3 1.6l-.1.4c-.1.5 0 1 .4 1.3.4.4.9.4 1.3.3l.4-.1c.5-.1 1.1-.2 1.6-.3 1.9-.5 3.3-1.5 4.7-2.9.2-.2.4-.4.6-.6.7-.7 1.4-1.4 2.1-2.1 2.3-2.3 4.5-4.5 6.8-6.8.4-.4.4-1 0-1.4l-.8-.8c-.4-.4-1-.4-1.4 0zM7.5 18c.6.6 1.4 1 2.3 1.1.2 0 .4 0 .5 0l-.3-.5c-1.3-2.6-1.5-5.6-.6-8.2.2-.5-.1-1.1-.6-1.3l-1-.4c-2.3 1.6-4.1 4.2-4.1 7.2.1 2.4 1 4.5 2.8 6.1l.8-.8c.4-.4.4-1 0-1.4z"/></svg>
+                    </div>
+                    <h3 class="text-2xl font-semibold mb-3 text-center">ปลอดสารพิษ 100%</h3>
+                    <p class="text-gray-600 text-center">เราไม่ใช้ยาฆ่าแมลงหรือสารเคมีใดๆ ในกระบวนการปลูก ทำให้ผักของเราปลอดภัยและดีต่อสุขภาพอย่างแท้จริง</p>
+                </div>
+
+                <!-- Benefit 2: สดใหม่ทุกวัน -->
+                <div class="bg-white p-8 rounded-xl shadow-lg border-t-4 border-primary-green transform transition duration-500 hover:scale-[1.02] hover:shadow-xl">
+                    <div class="text-5xl text-primary-green mb-4 text-center">
+                        <!-- Icon Placeholder: Water Drop -->
+                        <svg xmlns="http://www.w3.org/2000/svg" class="h-12 w-12 mx-auto" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C6.477 2 2 6.477 2 12c0 4.108 2.65 7.608 6.304 8.937l3.396 1.132c.189.063.395.063.584 0l3.396-1.132C19.35 19.608 22 16.108 22 12c0-5.523-4.477-10-10-10zm0 17.5c-3.153 0-5.724-2.302-6.195-5.324L12 3.65l6.195 10.526C17.724 17.198 15.153 19.5 12 19.5z"/></svg>
+                    </div>
+                    <h3 class="text-2xl font-semibold mb-3 text-center">ส่งมอบความสดใหม่</h3>
+                    <p class="text-gray-600 text-center">เราเก็บเกี่ยวผักตามการสั่งซื้อ เพื่อให้มั่นใจว่าผักที่คุณได้รับมีความสดใหม่ กรอบ และมีคุณค่าทางโภชนาการสูงสุด</p>
+                </div>
+
+                <!-- Benefit 3: อนุรักษ์น้ำ -->
+                <div class="bg-white p-8 rounded-xl shadow-lg border-t-4 border-primary-green transform transition duration-500 hover:scale-[1.02] hover:shadow-xl">
+                    <div class="text-5xl text-primary-green mb-4 text-center">
+                        <!-- Icon Placeholder: Hydroponics Plant -->
+                        <svg xmlns="http://www.w3.org/2000/svg" class="h-12 w-12 mx-auto" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C6.48 2 2 6.48 2 12c0 1.05.18 2.06.52 3.01l-1.04 1.04C1.04 15.06 1 14.54 1 14c0-4.97 4.03-9 9-9h2c1.38 0 2.5 1.12 2.5 2.5S13.38 10 12 10H8v2h4c2.21 0 4-1.79 4-4s-1.79-4-4-4H10C6.93 4 4.14 5.25 2.05 7.02L3 8.01c1.78-1.57 3.97-2.73 6.33-3.26C9.17 6.78 10.52 8 12 8c1.66 0 3 1.34 3 3s-1.34 3-3 3H8v2h4c2.76 0 5-2.24 5-5s-2.24-5-5-5H10c-3.79 0-7.1 2.11-8.77 5.18l1.04 1.04C3.89 10.45 6.06 9 9 9h2c.83 0 1.5-.67 1.5-1.5S12.83 6 12 6H10C6.93 6 4.14 7.25 2.05 9.02L3 10.01c1.78-1.57 3.97-2.73 6.33-3.26C9.17 8.78 10.52 10 12 10c1.66 0 3 1.34 3 3s-1.34 3-3 3H8v2h4c2.76 0 5-2.24 5-5s-2.24-5-5-5H10c-3.79 0-7.1 2.11-8.77 5.18l1.04 1.04C3.89 12.45 6.06 11 9 11h2c.83 0 1.5-.67 1.5-1.5S12.83 8 12 8H10c-3.07 0-5.86 1.25-7.95 3.02L3 12.01c1.78-1.57 3.97-2.73 6.33-3.26C9.17 11.78 10.52 13 12 13c1.66 0 3 1.34 3 3s-1.34 3-3 3H8v2h4c2.76 0 5-2.24 5-5s-2.24-5-5-5H10c-3.79 0-7.1 2.11-8.77 5.18l1.04 1.04C3.89 14.45 6.06 13 9 13h2c.83 0 1.5-.67 1.5-1.5S12.83 11 12 11H10C6.93 11 4.14 12.25 2.05 14.02L3 15.01c1.78-1.57 3.97-2.73 6.33-3.26C9.17 16.78 10.52 18 12 18c1.66 0 3 1.34 3 3s-1.34 3-3 3H8v2h4c2.76 0 5-2.24 5-5s-2.24-5-5-5H10c-3.79 0-7.1 2.11-8.77 5.18l1.04 1.04C3.89 16.45 6.06 15 9 15h2c.83 0 1.5-.67 1.5-1.5S12.83 13 12 13H10c-3.07 0-5.86 1.25-7.95 3.02L3 17.01c1.78-1.57 3.97-2.73 6.33-3.26C9.17 19.78 10.52 21 12 21c1.66 0 3 1.34 3 3s-1.34 3-3 3H8v2h4c2.76 0 5-2.24 5-5s-2.24-5-5-5z"/></svg>
+                    </div>
+                    <h3 class="text-2xl font-semibold mb-3 text-center">เป็นมิตรต่อสิ่งแวดล้อม</h3>
+                    <p class="text-gray-600 text-center">ระบบไฮโดรโปนิกส์ใช้น้ำน้อยกว่าการปลูกแบบดั้งเดิมถึง 90% ช่วยรักษาสิ่งแวดล้อมและทรัพยากรธรรมชาติ</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 4. ส่วนสินค้า (Products Section) -->
+    <section id="products" class="py-16 md:py-24 bg-gray-100">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <h2 class="text-4xl font-bold mb-12 text-center text-primary-green section-header">ผลผลิตคุณภาพของเรา</h2>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8">
+
+                <!-- Product Card 1: กรีนโอ๊ค -->
+                <div class="bg-white rounded-xl shadow-xl overflow-hidden group">
+                    <img src="" alt="ผักกรีนโอ๊ค" class="w-full h-64 object-cover transition duration-500 group-hover:scale-105">
+                    <div class="p-6">
+                        <h3 class="text-2xl font-bold mb-2 text-dark-green">กรีนโอ๊ค (Green Oak)</h3>
+                        <p class="text-gray-600 mb-4">ผักสลัดยอดนิยม ใบหยักสวยงาม รสชาติหวานอ่อนๆ กรอบอร่อย เหมาะสำหรับทำสลัดและแซนด์วิช</p>
+                        <p class="text-3xl font-extrabold text-primary-green">฿40 <span class="text-base font-normal text-gray-500">/ 500 กรัม</span></p>
+                        <a href="#contact" class="mt-4 block w-full text-center py-2 bg-primary-green text-white rounded-lg hover:bg-dark-green transition duration-300 font-semibold">สั่งซื้อ</a>
+                    </div>
+                </div>
+
+                <!-- Product Card 2: เรดโอ๊ค -->
+                <div class="bg-white rounded-xl shadow-xl overflow-hidden group">
+                    <img src="" alt="ผักเรดโอ๊ค" class="w-full h-64 object-cover transition duration-500 group-hover:scale-105">
+                    <div class="p-6">
+                        <h3 class="text-2xl font-bold mb-2 text-dark-green">เรดโอ๊ค (Red Oak)</h3>
+                        <p class="text-gray-600 mb-4">สีแดงสวย มีสารต้านอนุมูลอิสระสูง เนื้อนุ่มกว่ากรีนโอ๊คเล็กน้อย ใช้ตกแต่งจานอาหารก็ดูดี</p>
+                        <p class="text-3xl font-extrabold text-primary-green">฿45 <span class="text-base font-normal text-gray-500">/ 500 กรัม</span></p>
+                        <a href="#contact" class="mt-4 block w-full text-center py-2 bg-primary-green text-white rounded-lg hover:bg-dark-green transition duration-300 font-semibold">สั่งซื้อ</a>
+                    </div>
+                </div>
+
+                <!-- Product Card 3: คอส -->
+                <div class="bg-white rounded-xl shadow-xl overflow-hidden group">
+                    <img src="" alt="ผักคอส" class="w-full h-64 object-cover transition duration-500 group-hover:scale-105">
+                    <div class="p-6">
+                        <h3 class="text-2xl font-bold mb-2 text-dark-green">คอส (Cos Lettuce)</h3>
+                        <p class="text-gray-600 mb-4">เนื้อแน่น กรอบ และมีรสชาติเฉพาะตัว เป็นส่วนประกอบสำคัญของซีซาร์สลัดที่แท้จริง</p>
+                        <p class="text-3xl font-extrabold text-primary-green">฿50 <span class="text-base font-normal text-gray-500">/ กิโลกรัม</span></p>
+                        <a href="#contact" class="mt-4 block w-full text-center py-2 bg-primary-green text-white rounded-lg hover:bg-dark-green transition duration-300 font-semibold">สั่งซื้อ</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 5. ส่วนแกลเลอรี่ฟาร์ม (Farm Gallery/Proof) - ใส่รูปภาพแกลเลอรี่ -->
+    <section class="py-16 md:py-24">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <h2 class="text-4xl font-bold mb-12 text-center text-dark-green section-header">ภาพบรรยากาศจากฟาร์ม</h2>
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-4">
+                <img src="" alt="โรงเรือนไฮโดรโปนิกส์" class="w-full h-full object-cover rounded-lg shadow-md hover:shadow-xl transition duration-300 cursor-pointer aspect-[4/3]">
+                <img src="" alt="ช่วงเวลาเก็บเกี่ยว" class="w-full h-full object-cover rounded-lg shadow-md hover:shadow-xl transition duration-300 cursor-pointer aspect-[3/4]">
+                <img src="" alt="ระบบน้ำสะอาด" class="w-full h-full object-cover rounded-lg shadow-md hover:shadow-xl transition duration-300 cursor-pointer aspect-[4/3]">
+                <img src="" alt="ผักใบเขียวใกล้ๆ" class="w-full h-full object-cover rounded-lg shadow-md hover:shadow-xl transition duration-300 cursor-pointer aspect-[3/4]">
+            </div>
+        </div>
+    </section>
+
+    <!-- 6. ส่วนติดต่อและสั่งซื้อ (Contact/Order Section) -->
+    <section id="contact" class="py-16 md:py-24 bg-primary-green/10">
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <h2 class="text-4xl font-bold mb-6 text-dark-green section-header">สั่งซื้อ หรือ สอบถามเพิ่มเติม</h2>
+            <p class="text-xl text-gray-700 mb-10">
+                เรายินดีรับออร์เดอร์ทั้งปลีกและส่ง หากต้องการปริมาณมาก โปรดติดต่อเราล่วงหน้า
+            </p>
+
+            <div class="bg-white p-8 rounded-xl shadow-2xl space-y-6 border border-primary-green/50">
+                <div class="flex flex-col sm:flex-row justify-around space-y-4 sm:space-y-0 sm:space-x-8">
+                    <!-- Contact 1: Line ID -->
+                    <div class="text-left">
+                        <p class="text-2xl font-semibold text-primary-green mb-1">Line ID:</p>
+                        <p class="text-3xl font-extrabold text-gray-800">@FarmSrikiew</p>
+                    </div>
+
+                    <!-- Contact 2: Phone -->
+                    <div class="text-left">
+                        <p class="text-2xl font-semibold text-primary-green mb-1">โทรศัพท์:</p>
+                        <p class="text-3xl font-extrabold text-gray-800">09x-xxx-xxxx</p>
+                    </div>
+                </div>
+
+                <hr class="border-gray-200">
+
+                <!-- Simple Contact Form Placeholder -->
+                <form onsubmit="event.preventDefault(); showOrderMessage();" class="mt-8 space-y-4 text-left">
+                    <input type="text" placeholder="ชื่อ-นามสกุล" required class="w-full p-3 border border-gray-300 rounded-lg focus:ring-primary-green focus:border-primary-green">
+                    <input type="email" placeholder="อีเมล (สำหรับติดต่อกลับ)" required class="w-full p-3 border border-gray-300 rounded-lg focus:ring-primary-green focus:border-primary-green">
+                    <textarea placeholder="รายการสินค้าที่ต้องการสั่งซื้อ (เช่น กรีนโอ๊ค 1 กก.)" rows="4" required class="w-full p-3 border border-gray-300 rounded-lg focus:ring-primary-green focus:border-primary-green"></textarea>
+                    <button type="submit" class="w-full py-3 bg-dark-green text-white font-bold rounded-lg shadow-md hover:bg-gray-700 transition duration-300 transform hover:scale-[1.01]">
+                        ส่งรายการสั่งซื้อ
+                    </button>
+                </form>
+
+                <!-- Message Box Placeholder -->
+                <div id="order-message" class="hidden p-4 mt-4 bg-yellow-100 text-yellow-700 rounded-lg font-medium border border-yellow-300">
+                    <!-- ข้อความแจ้งเตือนจะแสดงที่นี่ -->
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-bg-dark py-8">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center text-gray-400 text-sm">
+            <p>&copy; <span id="current-year"></span> ฟาร์มผักสีเขียว. สงวนลิขสิทธิ์ทั้งหมด</p>
+            <p class="mt-1">ปลูกด้วยความใส่ใจ ปลอดภัยจากสารเคมี | <a href="#hero" class="hover:text-primary-green">กลับสู่ด้านบน</a></p>
+        </div>
+    </footer>
+
+    <script>
+        // กำหนดปีปัจจุบันในส่วน Footer
+        document.getElementById('current-year').textContent = new Date().getFullYear();
+
+        /**
+         * แสดงข้อความเมื่อฟอร์มถูกส่ง (เนื่องจากไม่มี Backend จริง)
+         */
+        function showOrderMessage() {
+            const messageBox = document.getElementById('order-message');
+            messageBox.textContent = "ขอบคุณสำหรับรายการสั่งซื้อ! ทางฟาร์มจะติดต่อกลับไปโดยเร็วที่สุดครับ/ค่ะ (นี่คือข้อความจำลองเนื่องจากไม่มีระบบหลังบ้าน)";
+            messageBox.classList.remove('hidden');
+
+            // ซ่อนข้อความหลังจาก 5 วินาที
+            setTimeout(() => {
+                messageBox.classList.add('hidden');
+            }, 5000);
+        }
+
+        // เพิ่มการเลื่อนแบบ Smooth Scrolling สำหรับมือถือ (ถ้าเบราว์เซอร์ไม่รองรับ scroll-behavior: smooth)
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                document.querySelector(this.getAttribute('href')).scrollIntoView({
+                    behavior: 'smooth'
+                });
+            });
+        });
+    </script>
+</body>
+</html>
+
